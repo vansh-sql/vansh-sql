@@ -25,6 +25,7 @@ Currently strengthening my SQL and data analytics skills through hands-on projec
 
 
 
+
 **Automation & Development**
 
 ![Google Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
